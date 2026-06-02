@@ -1,0 +1,15 @@
+ Um branch ou ramificação, é uma instrução na linguagem da programação em que o código desvia de seu caminho original ao seguir outra instrução, eles podem ser tanto condicionais ou incondicionais.
+ Em branches condicionais, o código apenas ramificará para o outro set de instruções se ele alcançar uma condição específica. 
+ Um branch incondicional, é um branch que sempre vai ocorrer, sem a necessidade de um certo set de condições for alcançado.
+ As instruções para um branch condicional podem ser tanto diretas, indiretas quanto relativas. Nas condições diretas, as condições para um branching contém as novas instruções que o branch dever seguir.
+ Nas condições indiretas, as condições para o branching o direcionam para as novas instruções que a ramificação do código seguirá.
+ Nas condições relativas, as instruções dizem para o código a diferença entre as instruções atuais e as instruções que está tentando se alcançar.
+ Branches servem para facilitar o funcionamento de um código e o seu fluxo durantes loops e situações condicionais, assim servindo para exercitar um novo set de instruções se necessárias condições tenham sido programadas para terem um diferente funcionamento de aquele do código principal.
+Exemplo 1: Um usuário apresenta permissões especiais em um site, porém para evitar conflitos com o seu uso doméstico do site, ele precisa de um meio para alterar entre um usuário comum e um usuário com permissões especiais sem precisar ter duas contas:
+ Nesse caso, um branch poderia ativar sempre que um certo botão na configuração de sua conta for ativado, assim seguindo novas instruções que permitem o usuário a usar suas permissões especiais no app quando for necessário quando esse modo for ativado.
+Exemplo 2: Um jogo apresenta um chefão secreto que substitui o boss final caso certas condições sejam atingidas.
+ Para isso, o desenvolvedores do jogo podem criar um branch que a partir de um momento em que o jogador atinge tais condições mas ainda não alcançou o boss final, esse chefão é desbloqueado em vez do original.
+ Assim permitindo que os desenvolvedores escolham o tipo de boss que o jogador enfrentará em sua aventura dependendo de suas escolhas.
+Exemplo 3: Em uma fábrica as máquinas devem separar diferentes tipos de materiais por meio do uso de câmeras para uma boa identificação visual para evitar problemas que podem ocorrer sem a identificação visual.
+ As máquinas podem ser programadas para separar o materiais por meio de estímulos visuais que elas recebem, como cor, forma e tamanho dos materiais, com um branch permitindo as câmeras das maquinas a seguir um certo caminho de instruções em seu código dependendo do material que é visualizado.
+Assim compreendemos o que é, para que serve, e como os branches afetam a programação e os nossos dia-a-dias e sua importância
